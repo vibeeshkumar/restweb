@@ -1,0 +1,175 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f5f4;
+    color: #263b3a;
+}
+
+header {
+    background-color: #173b3a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    font-size: 35px;
+    margin: 5px;
+}
+
+nav {
+    background-color: #39827b;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 20px;
+    font-size: 18px;
+}
+
+nav a:hover {
+    color: #f5d98b;
+}
+
+.banner {
+    background-image: url("https://images.unsplash.com/photo-1414235077428-338989a2e8c0");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.banner h2 {
+    font-size: 35px;
+}
+
+.content {
+    display: flex;
+    justify-content: space-around;
+    padding: 30px;
+}
+
+.card {
+    background-color: white;
+    width: 25%;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #cccccc;
+}
+
+.card a {
+    display: inline-block;
+    background-color: #39827b;
+    color: white;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.card a:hover {
+    background-color: #173b3a;
+}
+
+footer {
+    background-color: #173b3a;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Menu Page */
+
+.menu-title {
+    text-align: center;
+    color: #173b3a;
+    font-size: 30px;
+    margin: 30px;
+}
+
+/* Administration Page */
+
+.team-title {
+    text-align: center;
+    color: #173b3a;
+    font-size: 30px;
+    margin: 30px;
+}
+
+.team {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 25px;
+}
+
+.team-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    box-shadow: 0 2px 8px #cccccc;
+}
+
+.avatar {
+    width: 110px;
+    height: 110px;
+    min-width: 110px;
+    border-radius: 50%;
+    object-fit: cover;
+    background-color: #e0eeee;
+}
+
+.team-card h3 {
+    color: #173b3a;
+    margin-bottom: 8px;
+}
+
+/* Mobile View */
+
+@media (max-width: 768px) {
+
+    nav a {
+        margin: 8px;
+        font-size: 14px;
+    }
+
+    .content {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .card {
+        width: 100%;
+    }
+
+    .team {
+        grid-template-columns: 1fr;
+    }
+
+    .team-card {
+        gap: 15px;
+    }
+
+    .avatar {
+        width: 90px;
+        height: 90px;
+        min-width: 90px;
+    }
+
+    .banner h2 {
+        font-size: 28px;
+    }
+}
